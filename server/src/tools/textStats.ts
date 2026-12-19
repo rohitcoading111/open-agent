@@ -1,4 +1,3 @@
-
 import { tool } from 'langchain';
 import { z } from 'zod';
 
@@ -26,9 +25,9 @@ export function calculateTextStats(text: string) {
   const characters = normalized.length;
   const lines = normalized.split('\n').length;
   const sentences = normalized
-    .split(/[.!?]+/)
+    .split(/(?<!\d)[.!?]+|[.!?]+(?!\d)/)
     .map((part) => part.trim())
-    .filter(Boolean).length;
+    .filter((part) => /[\p{L}\p{N}]/u.test(part)).length;
 
   return {
     words,
@@ -52,4 +51,3 @@ export default tool(
     }),
   },
 );
-

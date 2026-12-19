@@ -1,0 +1,17 @@
+* [33m8eb27b5[m[33m ([m[1;36mHEAD[m[33m -> [m[1;32mfeat/text-stats-tool[m[33m)[m test: cover text stats tool invocation
+[31m|[m *   [33m9bc21fb[m[33m ([m[1;31morigin/feat/text-stats-tool[m[33m)[m Merge branch 'main' into feat/text-stats-tool
+[31m|[m [32m|[m[33m\[m  
+[31m|[m [32m|[m * [33m9581c4a[m feat: add Wikipedia summary tool (#49)
+[31m|[m [32m|[m * [33m23f8284[m feat(tools): add pure-code unit converter tool (#45)
+[31m|[m [32m|[m * [33mfcc37c6[m Issue 57 postal code lookup (#84)
+[31m|[m [32m|[m * [33mfec2abd[m test: add registry tests for tool order and schema examples (#91)
+[31m|[m [32m|[m * [33m9ae5210[m feat(tools): add date_difference tool (#88)
+[31m|[m [32m|[m * [33ma1b3af5[m fix(theme): follow system preference until manually changed (#85)
+[31m|[m [32m|[m * [33m42d036e[m feat(chat): implement chat renaming functionality with validation and update sidebar (#82)
+[31m|[m [32m|[m * [33m8bb1634[m fix: ignore stale messages when switching chats (#44)
+[31m|[m [32m|[m * [33mcf26738[m test: add unit tests for SSE helpers (#90)
+[31m|[m [32m|[m *   [33mdbe7224[m Merge branch 'main' of https://github.com/ankurdotio/open-agent
+[31m|[m [32m|[m [34m|[m[35m\[m  
+[31m|[m [32m|[m * [35m|[m [33m3efd3c7[m Merge branch 'main' of https://github.com/ankurdotio/open-agent
+[31m|[m [32m|[m * [35m|[m [33mef5795f[m fix: open every unassigned wave issue and verify claim notes
+[31m|[m [32m|[m * [35m|[m [33m7d19660[m feat: wave 2 issues and claim rules

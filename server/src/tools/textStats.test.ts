@@ -32,6 +32,12 @@ describe('textStats', () => {
     expect(result.characters).toBe(input.length);
   });
 
+  it('does not split sentences on decimals or count closing quotes as separate sentences', () => {
+    expect(calculateTextStats('Pi is 3.14.').sentences).toBe(1);
+    expect(calculateTextStats('"Hello."').sentences).toBe(1);
+    expect(calculateTextStats('"Pi is 3.14." Next sentence!').sentences).toBe(2);
+  });
+
   it('tests the tool through invoke', async () => {
     const result = await textStats.invoke({
       text: 'Hello world.\nHow are you?',
